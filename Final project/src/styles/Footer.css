@@ -1,0 +1,30 @@
+.Footer {
+  background-color: #131921; /* Amazon dark */
+  color: #ffffff;
+  padding: 25px 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.Footer p {
+  margin: 6px 0;
+  color: #d1d5db;
+}
+
+.Footer p:first-child {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.Footer p:last-child {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .Footer {
+    padding: 20px 10px;
+    font-size: 13px;
+  }
+}

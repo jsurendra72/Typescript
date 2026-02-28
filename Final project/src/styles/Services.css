@@ -1,0 +1,48 @@
+.services1 {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: paleturquoise;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.services1 h1 {
+  text-align: center;
+  color: #0a1f44;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.services1 h3 {
+  color: #0072ff;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.services1 ul {
+  padding-left: 20px;
+}
+
+.services1 li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .services1 {
+    padding: 25px;
+    margin: 20px;
+  }
+
+  .services1 h1 {
+    font-size: 26px;
+  }
+
+  .services1 h3 {
+    font-size: 18px;
+  }
+}
